@@ -1,4 +1,6 @@
 Hallo Ini Perkenalan Saya
 Nama : Muhammad Abdurrahman As-Syauqi
 Divisi : FrontEnd
+Jurusan : D3 RPLA
+Kata kata hari ini : Satu titik dua koma kurang titik kita koma
 
